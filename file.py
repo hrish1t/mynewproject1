@@ -5,3 +5,5 @@ print("HI")
 print("New feature")
 print("Kill Bestfriend")
 print("Kill Girlfriend")
+for i in range(20,24):
+    print(i)
